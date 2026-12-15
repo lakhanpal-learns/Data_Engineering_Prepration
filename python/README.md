@@ -6,10 +6,10 @@ A difficulty-wise index of the Python problems solved in this preparation roadma
 
 | Difficulty | Problems solved | Problem notes |
 |---|---:|---|
-| Easy | 4 | [View easy problems](./easy-problem/) |
+| Easy | 5 | [View easy problems](./easy-problem/) |
 | Medium | 2 | [View medium problems](./medium-problem/) |
 | Hard | 0 | [View hard problems](./hard-problem/) |
-| **Total** | **6** | |
+| **Total** | **7** | |
 
 ## Easy Problems
 
@@ -17,6 +17,7 @@ A difficulty-wise index of the Python problems solved in this preparation roadma
 2. [The Word Flipper](./easy-problem/word_flipper.md) — Reverse the order of words in a sentence.
 3. [The Address Surgeon](./easy-problem/address_surgeon.md) — Parse a comma-separated mailing address into fields.
 4. [Where the Lines Break](./easy-problem/where_the_lines_break.md) — Split a string into tokens while handling irregular whitespace.
+5. [The Streak Breaker](./easy-problem/the_streak_breaker.md) — Remove consecutive duplicates while preserving the order of non-consecutive repeats.
 
 ## Medium Problems
 
