@@ -7,9 +7,9 @@ A difficulty-wise index of the Python problems solved in this preparation roadma
 | Difficulty | Problems solved | Problem notes |
 |---|---:|---|
 | Easy | 5 | [View easy problems](./easy-problem/) |
-| Medium | 2 | [View medium problems](./medium-problem/) |
+| Medium | 3 | [View medium problems](./medium-problem/) |
 | Hard | 0 | [View hard problems](./hard-problem/) |
-| **Total** | **7** | |
+| **Total** | **8** | |
 
 ## Easy Problems
 
@@ -23,6 +23,7 @@ A difficulty-wise index of the Python problems solved in this preparation roadma
 
 1. [The Ranked Dict](./medium-problem/ranked_dict.md) — Sort dictionary entries by score to build a descending leaderboard.
 2. [The Tree Measurer](./medium-problem/tree_measurer.md) — Use recursion to calculate the maximum depth of a binary tree.
+3. [The Numbered Chair](./medium-problem/the_numbered_chair.md) — Rank dictionary entries by score, break ties alphabetically, and return a 1-based position.
 
 ## Hard Problems
 
